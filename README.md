@@ -178,7 +178,7 @@ MIT License — see [LICENSE](LICENSE)
 
 ## About NeatLabs™
 
-**NeatLabs™** is a Service-Disabled Veteran-Owned Small Business (SDVOSB) specializing in cybersecurity, AI platform development, and federal compliance consulting.
+**NeatLabs™** is a Veteran-Owned Small Business (VOSB) specializing in cybersecurity, AI platform development, and federal compliance consulting.
 
 Agent Scope is part of NeatLabs' security tooling portfolio, built to protect organizations operating in the AI agent ecosystem.
 
